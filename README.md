@@ -1,289 +1,153 @@
-<!-- Emerald #10B981 | Deep green #064E3B | Obsidian #0D1117 -->
-<!-- Keep assets/archmage-banner.jpg in your profile repository. -->
-
-<div align="center">
-
-<img src="./assets/archmage-banner.jpg" width="100%" alt="ARCHMAGE — Where curiosity becomes mastery" />
-
-<h1>H. M. Ahsan Habib Kushal</h1>
-
-<p><b>Applied AI · Software Engineering · Medical Vision-Language Research</b></p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3200&amp;pause=1100&amp;color=10B981&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=38&amp;lines=Applied+AI+%26+Deep+Learning;Bangla+NLP+%26+Computer+Vision;Full-Stack+Software+Engineering;Medical+Vision-Language+Research" width="760" alt="Applied AI, Bangla NLP, computer vision, full-stack engineering and medical vision-language research" />
-
-<p>
-  <a href="https://ahsanhabibkushal.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-064E3B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=34D399" alt="Portfolio" /></a>
-  <a href="https://huggingface.co/Archmage64"><img src="https://img.shields.io/badge/Hugging_Face-064E3B?style=for-the-badge&amp;logo=huggingface&amp;logoColor=34D399" alt="Hugging Face" /></a>
-  <a href="https://www.linkedin.com/in/h-m-ahsan-habib-kushal-0263731a1/"><img src="https://img.shields.io/badge/LinkedIn-064E3B?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:kushalahsan@gmail.com"><img src="https://img.shields.io/badge/Email-064E3B?style=for-the-badge&amp;logo=gmail&amp;logoColor=34D399" alt="Email" /></a>
+<p align="center">
+  <img src="./assets/archmage-banner.jpg" width="100%" alt="Archmage — Where curiosity becomes mastery" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/OPEN_TO-Research_%26_Internships-10B981?style=flat-square&amp;labelColor=0D1117" alt="Open to research and internships" />
-  <img src="https://img.shields.io/badge/BASED_IN-Dhaka%2C_Bangladesh-10B981?style=flat-square&amp;labelColor=0D1117" alt="Based in Dhaka, Bangladesh" />
-</p>
-
-<p>
-  <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#selected-work">Projects</a> &nbsp;·&nbsp;
-  <a href="#research">Research</a> &nbsp;·&nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
-  <a href="#credentials">Credentials</a> &nbsp;·&nbsp;
-  <a href="#activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#connect">Connect</a>
-</p>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:064E3B,50:10B981,100:064E3B&amp;height=3" width="100%" alt="" />
-
-<a name="about"></a>
-<h2><img src="https://img.shields.io/badge/01-ABOUT_ME-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="01 · About me" /></h2>
-
-I'm a final-year **Computer Science and Engineering undergraduate at NITER, University of Dhaka**, building practical AI applications and full-stack software.
-
-My work spans **Bangla NLP, computer vision, recommendation systems, backend engineering and CPU-friendly inference**. My thesis explores **medical vision-language learning and contrastive representations**. Beyond building, I enjoy competitive programming and contributing to science and computing communities.
+<h1 align="center">H. M. Ahsan Habib Kushal</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CGPA-3.76_%2F_4.00-10B981?style=for-the-badge&amp;labelColor=064E3B" alt="CGPA 3.76 out of 4.00" />
-  <img src="https://img.shields.io/badge/CLASS_RANK-2nd-10B981?style=for-the-badge&amp;labelColor=064E3B" alt="Second in class" />
-  <img src="https://img.shields.io/badge/BAIC_2025-4th_%C2%B7_Senior-10B981?style=for-the-badge&amp;labelColor=064E3B" alt="BAIC 2025: fourth place, Senior category" />
+  <strong>Applied AI · Software engineering · Medical vision-language research</strong><br>
+  Dhaka, Bangladesh
 </p>
 
-> **Learning the theory. Engineering the solution.**
+<p align="center">
+  <a href="https://ahsanhabibkushal.vercel.app/"><strong>Portfolio</strong></a> ·
+  <a href="https://huggingface.co/Archmage64">Hugging Face</a> ·
+  <a href="https://www.linkedin.com/in/ahsanhabibkushal/">LinkedIn</a> ·
+  <a href="mailto:kushalahsan@gmail.com">Email</a>
+</p>
 
-<a name="selected-work"></a>
-<h2><img src="https://img.shields.io/badge/02-SELECTED_WORK-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="02 · Selected work" /></h2>
+I'm a final-year Computer Science and Engineering student at **NITER, University of Dhaka**. I work on Bangla news classification, disaster response simulations and full-stack web applications. My thesis explores how models connect chest X-rays with radiology reports.
 
-<table>
-<tr>
-<td valign="top">
-  <img src="https://img.shields.io/badge/FLAGSHIP-BANGLA_NLP-10B981?style=flat-square&amp;labelColor=0D1117" alt="Flagship project: Bangla NLP" />
-  <h3>🛡️ HeadlineGuard BD</h3>
-  <p>Clickbait detection for Bangla news headlines. The deployed model blends <b>SVM and fine-tuned BanglaBERT</b>, supporting headline-only input or a headline with the article opening.</p>
-  <p><b>Project-reported evaluation · Official test split · Headline-only route</b></p>
-  <p>
-    <img src="https://img.shields.io/badge/Accuracy-82.84%25-10B981?style=flat-square&amp;labelColor=064E3B" alt="Accuracy: 82.84 percent" />
-    <img src="https://img.shields.io/badge/Clickbait_F1-75.56%25-10B981?style=flat-square&amp;labelColor=064E3B" alt="Clickbait-class F1: 75.56 percent" />
-    <img src="https://img.shields.io/badge/Test_examples-3%2C012-10B981?style=flat-square&amp;labelColor=064E3B" alt="3,012 test examples" />
-  </p>
-  <p><sub>Python · scikit-learn · PyTorch · Transformers · Streamlit</sub></p>
-  <p>
-    <a href="https://headlineguardbd.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-10B981?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Try HeadlineGuard BD" /></a>
-    <a href="https://huggingface.co/Archmage64/HeadlineguardBD"><img src="https://img.shields.io/badge/MODEL_%26_RESULTS-064E3B?style=for-the-badge&amp;logo=huggingface&amp;logoColor=34D399" alt="Model and evaluation results" /></a>
-    <a href="https://github.com/AhsanCS64/HeadlineGuard_BD"><img src="https://img.shields.io/badge/SOURCE-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=34D399" alt="HeadlineGuard BD source" /></a>
-  </p>
-</td>
-</tr>
-</table>
+I'm open to **research collaborations, internships and software projects**.
+
+[Projects](#selected-projects) · [Research](#research) · [Toolkit](#toolkit) · [Credentials](#credentials)
+
+## Selected projects
+
+### Crisis Room of Control
+
+How many people can relief teams reach in the first 24 hours of a flood? I built a simulator where you can change the fleet, move incidents and replay the same scenario with different dispatch policies.
+
+[**Try the simulation**](https://crisis-room-of-control.streamlit.app/) · [Source code](https://github.com/AhsanCS64/Crisis-Room-of-Control)
+
+[![Crisis Room of Control showing a simulated river flood across Bangladesh, with team locations, queued incidents and response coverage](./assets/crc-national-response.jpeg)](https://crisis-room-of-control.streamlit.app/)
+
+- **Dispatch** · Route emergency vehicles through Dhanmondi or coordinate rescue, medical and relief teams across Bangladesh's 64 districts.
+- **Reinforcement learning** · Compare a trained MaskablePPO agent with rule-based dispatch and inspect the actions available at each decision.
+- **Computer vision** · Assess damage in paired satellite images with DINOv2 and MobileNetV3. An optional CLIP model matches clothing descriptions to people in a synthetic gallery.
+
+### HeadlineGuard BD
+
+I combined a linear SVM with fine-tuned BanglaBERT to detect clickbait in Bangla news. On **3,012 headlines** from the official test split, the headline-only model achieved **82.84% accuracy** and **75.56% clickbait-class F1**.
+
+[**Try a headline**](https://headlineguardbd.streamlit.app/) · [Model and results](https://huggingface.co/Archmage64/HeadlineguardBD) · [Source code](https://github.com/AhsanCS64/HeadlineGuard_BD)
 
 <details>
-<summary><b>Evaluation details and earlier experiments</b></summary>
+<summary>What changes when the article opening is available?</summary>
 
-Results are documented in the [model card](https://huggingface.co/Archmage64/HeadlineguardBD). A separate evaluation on **400 reserved headlines** is awaiting human annotations.
+The model that also reads the article opening scored 82.95% accuracy and 76.78% clickbait-class F1 on 3,009 examples with usable openings. The different sample counts limit direct comparison. The openings came from the dataset. Evaluating the snippets readers actually see before clicking is a separate task.
 
-The headline-plus-article-opening route reports **82.95% accuracy** and **76.78% clickbait-class F1** over **3,009 examples with usable openings**. The routes use different input sets, so their results are not a like-for-like comparison. Article openings come from the dataset; actual pre-click snippets need separate evaluation.
-
-The broader project compares classical ML, recurrent networks and transformers. Earlier **validation macro F1 on the same split** was:
-
-| Model | Validation macro F1 |
-| :--- | ---: |
-| BanglaBERT | 0.8032 |
-| Linear SVM | 0.7786 |
-
-These validation scores use a different setup and metric from the official-test clickbait-class F1 above.
+Earlier validation runs measured macro F1 across both classes. BanglaBERT scored 0.8032 and the linear SVM scored 0.7786. A separate set of 400 reserved headlines awaits human annotation.
 
 </details>
 
-<br />
+### More projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <h3>📚 DocChat</h3>
-  <p><b>Document Q&amp;A with source passages</b></p>
-  <p>BM25 retrieval, Gemini drafting and a LangGraph verification loop connect answers with the excerpts used to check them.</p>
-  <p><sub>Python · Streamlit · BM25 · LangGraph · Gemini</sub></p>
-  <a href="https://github.com/AhsanCS64/docchat"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-064E3B?style=flat-square&amp;logo=github&amp;logoColor=34D399" alt="Explore DocChat" /></a>
-</td>
-<td width="50%" valign="top">
-  <h3>🧠 MindScope</h3>
-  <p><b>Explainable machine learning</b></p>
-  <p>Explore student survey data and recorded-label predictions from a five-model XGBoost ensemble with SHAP explanations.</p>
-  <p><sub>XGBoost · SHAP · TypeScript · FastAPI</sub></p>
-  <a href="https://mind-scope-tau.vercel.app/#overview"><img src="https://img.shields.io/badge/LIVE_DEMO-10B981?style=flat-square" alt="Try MindScope" /></a>
-  <a href="https://github.com/AhsanCS64/MindScope"><img src="https://img.shields.io/badge/SOURCE-064E3B?style=flat-square&amp;logo=github&amp;logoColor=34D399" alt="MindScope source" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3>🌾 Detective Rice!</h3>
-  <p><b>Computer vision for rice varieties</b></p>
-  <p>Classify Bangladeshi rice varieties from close-up images of individual uncooked grains, with top-three predictions and two inference runtimes.</p>
-  <p><sub>PyTorch · ONNX Runtime · Streamlit</sub></p>
-  <a href="https://detective-rice.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-10B981?style=flat-square" alt="Try Detective Rice" /></a>
-  <a href="https://github.com/AhsanCS64/Detective-Rice"><img src="https://img.shields.io/badge/SOURCE-064E3B?style=flat-square&amp;logo=github&amp;logoColor=34D399" alt="Detective Rice source" /></a>
-</td>
-<td width="50%" valign="top">
-  <h3>🏠 CTRx</h3>
-  <p><b>Central Tenancy Records</b></p>
-  <p>Verifiable rental histories and tenancy transparency, supported by relational data modelling and database migrations.</p>
-  <p><sub>FastAPI · PostgreSQL · SQLAlchemy · Alembic</sub></p>
-  <a href="https://ctrx-chi.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-10B981?style=flat-square" alt="Try CTRx" /></a>
-  <a href="https://github.com/AhsanCS64/CTRx"><img src="https://img.shields.io/badge/SOURCE-064E3B?style=flat-square&amp;logo=github&amp;logoColor=34D399" alt="CTRx source" /></a>
-</td>
-</tr>
-</table>
+- **[AgentAgro](https://github.com/AhsanCS64/Agent-Agro)** maps farmland in satellite images and flags changes between dates. [Model weights](https://huggingface.co/Archmage64/AgentAgro)
+- **[সংবিধান বিশেষজ্ঞ](https://github.com/AhsanCS64/ReCoDE-Legal-Intelligence)** searches constitutional sources in Bangla and English and lets learners practise preparing a fictional case. [Model files](https://huggingface.co/Archmage64/ReCoDE-Legal-Intelligence)
+- **[Paperdesk](https://github.com/AhsanCS64/Paperdesk)** searches across PDFs and links answers to the quoted pages. [Demo](https://paperdesk-v16.streamlit.app/)
+- **[CTRx](https://github.com/AhsanCS64/CTRx)** gives tenants and landlords a shared record of verified tenancy and rent payments. [Demo](https://ctrx-chi.vercel.app/)
 
 <details>
-<summary><b>🗂️ More projects, systems and utilities</b></summary>
+<summary><strong>Explore more AI applications, web platforms and utilities</strong></summary>
 
-| Project | Focus | Links |
-| :--- | :--- | :--- |
-| **GameSense V2** | Game recommendations from one favourite title or several liked games. | [Demo](https://gamesense-v2.streamlit.app/) · [Code](https://github.com/AhsanCS64/GameSenseV2) |
-| **Scarlet Dish** | Nearly 10,000 South Asian recipes, ingredient- and season-aware discovery, semantic similarity and rule-based adaptation to seven cuisines. | [Demo](https://scarlet-dish.streamlit.app/) · [Code](https://github.com/AhsanCS64/Scarlet-Dish) |
-| **KhamarBari** | Livestock, poultry, fisheries, workforce, expenses, orders and production. React, Node.js, Express and MongoDB. | [Demo](https://khamar-bari-v2-rho.vercel.app/) · [Code](https://github.com/AhsanCS64/KhamarBari_v2) |
-| **CMRx** | Medical-record management and disease tracking. PHP and MySQL. | [Demo](https://cmrx.rf.gd/cmrx/Homepage.php) · [Code](https://github.com/AhsanCS64/cmrx) |
-| **ImageHater** | Document scanning, corner detection, perspective correction, cleanup and multi-page PDF export. Python, OpenCV and PyInstaller. | [Code](https://github.com/AhsanCS64/ImageHater) |
-| **Time Zone Meeting Planner** | An interactive desktop utility for overlapping working hours using Python's `zoneinfo`. | [Code](https://github.com/AhsanCS64/Time-Zone-Meeting-Planner) |
-| **FACTIV** | Garment-factory management with role-based operational modules. PHP and MySQL. | — |
-| **LYKORA** | A water-intelligence **concept** for garment-industry ETP monitoring, analytics and anomaly detection. | — |
+#### AI and machine learning
+
+- [DocChat](https://github.com/AhsanCS64/docchat) checks generated answers against passages retrieved with BM25 using a LangGraph workflow. [Demo](https://docchat-kushal.streamlit.app/)
+- [Detective Rice!](https://github.com/AhsanCS64/Detective-Rice) ranks three possible Bangladeshi rice varieties from a photo of one grain. [Demo](https://detective-rice.streamlit.app/)
+- [MindScope](https://github.com/AhsanCS64/MindScope) uses SHAP to explain how five XGBoost models predict recorded labels in student survey data. [Demo](https://mind-scope-tau.vercel.app/)
+- [Math Mage](https://github.com/AhsanCS64/mathmage) shows each tool call and calculation behind a conversational answer. [Demo](https://mathmage.streamlit.app/)
+- [GameSense V2](https://github.com/AhsanCS64/GameSenseV2) recommends games based on one or more favourites. [Demo](https://gamesense-v2.streamlit.app/)
+- [Scarlet Dish](https://github.com/AhsanCS64/Scarlet-Dish) searches nearly 10,000 South Asian recipes by ingredients and season. [Demo](https://scarlet-dish.streamlit.app/)
+
+#### Software and utilities
+
+- [KhamarBari](https://github.com/AhsanCS64/KhamarBari_v2) tracks farm production, workers, orders and expenses across branches. [Demo](https://khamar-bari-v2-rho.vercel.app/)
+- [CMRx](https://github.com/AhsanCS64/cmrx) manages medical records and tracks diagnoses over time. [Demo](https://cmrx.rf.gd/cmrx/Homepage.php)
+- [ImageHater](https://github.com/AhsanCS64/ImageHater) detects document edges, corrects perspective and exports multi-page PDFs.
+- [Time Zone Meeting Planner](https://github.com/AhsanCS64/Time-Zone-Meeting-Planner) finds overlapping work hours across time zones.
+- **FACTIV** manages garment factory operations with role-based access.
+- **LYKORA** is a concept for monitoring water treatment and detecting anomalies in garment factories.
+
+[Browse all repositories](https://github.com/AhsanCS64?tab=repositories)
 
 </details>
 
-<p align="center">
-  <a href="https://github.com/AhsanCS64?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-064E3B?style=for-the-badge&amp;logo=github&amp;logoColor=34D399" alt="Browse all repositories" /></a>
-</p>
+## Research
 
-<a name="research"></a>
-<h2><img src="https://img.shields.io/badge/03-RESEARCH-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="03 · Research" /></h2>
+**Can a model locate the part of a chest X-ray described in a radiology report?**
 
-**Medical vision-language learning · Contrastive representations · Reproducible evaluation**
+I implemented and ran **seven medical vision-language experiments** on Kaggle under the supervision of **Shakila Shafiq** at NITER. I used the authors' GitHub repositories as starting points and adapted the experiments to the datasets and computing resources I had available.
 
-My undergraduate thesis direction is to implement, study and evaluate **two to three medical vision-language methods**.
+### LoVT transfer pilot
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <h3>🔬 GLoRIA</h3>
-  <p><b>Global and local image–text alignment</b></p>
-  <p>Kaggle implementation with a global-only versus global-plus-local comparison on held-out IU X-Ray retrieval.</p>
-  <p><sub>Limited training budget. Published CheXpert benchmark reproduction remains pending.</sub></p>
-  <a href="https://github.com/AhsanCS64/GLoRia---Implementation--Contrastive-Learning-"><img src="https://img.shields.io/badge/VIEW_IMPLEMENTATION-064E3B?style=flat-square&amp;logo=github&amp;logoColor=34D399" alt="GLoRIA implementation" /></a>
-</td>
-<td width="50%" valign="top">
-  <h3>🧬 MedCLIP</h3>
-  <p><b>Medical image–language representation learning</b></p>
-  <p>A downstream study using the released checkpoint, projection-head fine-tuning, classification and image–report retrieval.</p>
-  <p><sub>Modified experimental study. Clinical retrieval did not outperform random ranking overall.</sub></p>
-  <a href="https://github.com/AhsanCS64/MedCLIP--Pipeline-Implementation"><img src="https://img.shields.io/badge/VIEW_IMPLEMENTATION-064E3B?style=flat-square&amp;logo=github&amp;logoColor=34D399" alt="MedCLIP implementation" /></a>
-</td>
-</tr>
-</table>
+I adapted a ResNet-50 with LoVT for one epoch on **2,637 Indiana University chest X-rays and their reports**. I then trained classifiers on frozen features from the original ImageNet encoder and the adapted encoder. I evaluated both on the same 2,500 ChestMNIST-64 test images.
+
+![ChestMNIST-64 pilot comparing ImageNet and LoVT. AUROC increased for all five findings, with the largest gain for cardiomegaly, from 0.592 to 0.692.](./assets/lovt-transfer.png)
+
+Across five findings, **macro AUROC rose from 0.643 to 0.689** in this single-seed pilot. Retrieval was harder. On 369 held-out image–report pairs, the matching report ranked first for just 0.81% of images.
+
+To measure how much sentence-to-region matching contributed, I'd repeat training with the same data and budget using only whole images and reports.
+
+[My results](https://github.com/AhsanCS64/Ahsan_Portfolio/blob/master/Frontend/src/data/research.js) · [LoVT paper](https://arxiv.org/abs/2112.02889) · [Authors' code](https://github.com/philip-mueller/lovt/tree/f548985d0e56989107948df983a7d508fe510878)
+
+### Image–report retrieval and classification
+
+- **GLoRIA** · I trained with and without word–region alignment. Across three seeds and 351 held-out IU X-Ray pairs, adding local alignment raised image-to-report Recall@10 from 7.03% to 7.31%. [My implementation](https://github.com/AhsanCS64/GLoRia---Implementation--Contrastive-Learning-) · [Authors' code](https://github.com/marshuang80/gloria)
+- **MedCLIP** · I froze the encoders and tuned the projection heads and temperature. Macro AUROC rose from 0.3535 to 0.8081 on a held-out ChestMNIST subset. Exact-match accuracy stayed below an always-negative baseline, and retrieval failed to beat random ranking overall. [My implementation](https://github.com/AhsanCS64/MedCLIP--Pipeline-Implementation) · [Authors' code](https://github.com/RyanWangZf/MedCLIP)
+
+### Phrase localisation and zero-shot prediction
+
+- **BioViL** · I mapped a phrase to a region on one Open-i X-ray. Mean intersection over union with the reference box was 0.455 across five thresholds. [Authors' code](https://github.com/microsoft/hi-ml/tree/b67c1d27c6b17d8e8ff01f8c507f3cabdb307388/hi-ml-multimodal)
+- **CheXzero** · On 12 selected Open-i images, rewording a pneumonia prompt moved one positive case below the 0.5 threshold. Every positive still ranked above every negative. [Authors' code](https://github.com/rajpurkarlab/CheXzero)
+- **CXR-CLIP** · I evaluated a pretrained ResNet-50 on 2,500 ChestMNIST images. Preliminary AUROC ranged from 0.655 for atelectasis to 0.826 for pleural effusion. [Authors' code](https://github.com/Soombit-ai/cxr-clip)
+- **KAD** · I ran KAD-224 on 2,500 ChestMNIST images across five findings. The checkpoint configuration references ChestX-ray14, the source of ChestMNIST, so possible training data overlap is still an open question. [Authors' code](https://github.com/xiaoman-zhang/KAD)
+
+The CXR-CLIP and KAD notebooks ran interactively. I still need to verify both results in fresh sessions.
+
+## Toolkit
+
+- **Languages** · Python, SQL, TypeScript, JavaScript, C++, C, Java, PHP
+- **Machine learning** · PyTorch, Transformers, scikit-learn, XGBoost, SHAP, OpenCV, ONNX Runtime
+- **Retrieval and applications** · FAISS, BM25, LangGraph, Gemini, Streamlit
+- **Web and data** · FastAPI, React, Node.js, Express, SQLAlchemy, Alembic, PostgreSQL, MySQL, MongoDB
+- **Development** · Git, Docker, Vercel, PyInstaller
+
+## Credentials
+
+**B.Sc. in Computer Science and Engineering, in progress**<br>
+National Institute of Textile Engineering and Research, University of Dhaka
+
+- **2nd in my department** with a CGPA of **3.76/4.00** after six semesters. My highest semester GPA was 3.94/4.00.
+- **4th place** in the senior category at BAIC 2025 and **5th place** at the NITER Innovate Hackathon.
+- Organizing Secretary at NITER Science Society and Deputy Treasurer at NITER Computer Club.
 
 <details>
-<summary><b>📖 Reading path, evaluation context and next questions</b></summary>
+<summary><strong>Professional certificates and specializations</strong></summary>
 
-- **Foundations read:** FaceNet, SimCLR, SimCSE, MoCo, BYOL, SimSiam and CLIP.
-- **Implementation studies:** GLoRIA and MedCLIP.
-- **Further reading:** BioViL, CheXzero, LoVT, CXR-CLIP and KAD.
-- **Next questions:** Local region-to-word retrieval scoring, stronger evaluation and comparisons across additional medical vision-language methods.
-
-MedCLIP classification ranking improved in the reported experiment, while the small clinical retrieval evaluation remained limited. The work is a modified downstream study, not an exact reproduction of the original paper.
-
-References: [GLoRIA official code](https://github.com/marshuang80/gloria) · [MedCLIP official code](https://github.com/RyanWangZf/MedCLIP) · [Awesome CLIP in Medical Imaging](https://github.com/zhaozh10/Awesome-CLIP-in-Medical-Imaging).
-
-My longer-term goal is to contribute rigorous research in contrastive learning, image processing and NLP while continuing to build useful AI applications.
+- [IBM AI Engineering Professional Certificate](https://www.credly.com/badges/34d55b30-25b8-4827-8512-227e45d27223)
+- [IBM Data Science Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/WONVSK7AXK14)
+- [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/0XXI95BCSCB6)
+- [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/BMUJJZF86X8W)
+- [PyTorch for Deep Learning](https://www.coursera.org/account/accomplishments/professional-cert/AKKNOEB1ZK53)
 
 </details>
 
-<a name="toolkit"></a>
-<h2><img src="https://img.shields.io/badge/04-TECHNICAL_TOOLKIT-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="04 · Technical toolkit" /></h2>
+---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv,fastapi,react,nodejs,express,ts,js,postgres,mongodb,mysql,docker,git,vercel&amp;perline=8&amp;theme=dark" alt="Python, PyTorch, scikit-learn, OpenCV, FastAPI, React, Node.js, Express, TypeScript, JavaScript, PostgreSQL, MongoDB, MySQL, Docker, Git and Vercel" />
-</p>
-
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python · Java · C++ · C · JavaScript · TypeScript · PHP · SQL |
-| **AI and data** | PyTorch · scikit-learn · Transformers · XGBoost · SHAP · OpenCV · ONNX Runtime · Streamlit |
-| **Retrieval and LLM apps** | BM25 · LangGraph · Gemini |
-| **Web and backend** | FastAPI · React · Node.js · Express · SQLAlchemy · Alembic |
-| **Databases and tools** | PostgreSQL · MySQL · MongoDB · Git · GitHub · Docker · Vercel · PyInstaller |
-
-<a name="credentials"></a>
-<h2><img src="https://img.shields.io/badge/05-EDUCATION_%26_CREDENTIALS-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="05 · Education and credentials" /></h2>
-
-**B.Sc. in Computer Science and Engineering — undergraduate**  
-National Institute of Textile Engineering and Research **(NITER), University of Dhaka**
-
-| Achievement | Details |
-| :--- | :--- |
-| **Academic record** | CGPA **3.76 / 4.00** · **2nd** in class |
-| **Highest semester GPA** | **3.94 / 4.00** |
-| **BAIC 2025** | **4th place** · Senior category |
-| **NITER Science Society** | Organizing Secretary |
-| **NITER Computer Club** | Deputy Treasurer |
-
-### Certifications
-
-| Credential | Issuer | Year |
-| :--- | :--- | :---: |
-| Deep Learning Specialization | DeepLearning.AI · Andrew Ng | 2026 |
-| Machine Learning Specialization | DeepLearning.AI · Andrew Ng | 2026 |
-| PyTorch Professional Certificate | DeepLearning.AI | 2026 |
-| IBM Data Science Professional Certificate | IBM | 2026 |
-
-<a name="activity"></a>
-<h2><img src="https://img.shields.io/badge/06-GITHUB_ACTIVITY-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="06 · GitHub activity" /></h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AhsanCS64&amp;theme=github_dark&amp;title_color=10B981&amp;text_color=E5E7EB&amp;bg_color=0D1117&amp;border_color=064E3B&amp;icon_color=34D399&amp;chart_color=10B981" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AhsanCS64&amp;theme=github&amp;title_color=047857&amp;text_color=24292F&amp;bg_color=FFFFFF&amp;border_color=D1FAE5&amp;icon_color=059669&amp;chart_color=10B981" width="100%" alt="GitHub profile summary and contribution graph" />
-</picture>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhsanCS64&amp;theme=github_dark&amp;title_color=10B981&amp;text_color=E5E7EB&amp;bg_color=0D1117&amp;border_color=064E3B&amp;icon_color=34D399&amp;chart_color=10B981" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhsanCS64&amp;theme=github&amp;title_color=047857&amp;text_color=24292F&amp;bg_color=FFFFFF&amp;border_color=D1FAE5&amp;icon_color=059669&amp;chart_color=10B981" width="350" alt="GitHub activity statistics" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AhsanCS64&amp;theme=github_dark&amp;title_color=10B981&amp;text_color=E5E7EB&amp;bg_color=0D1117&amp;border_color=064E3B&amp;icon_color=34D399&amp;chart_color=10B981" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AhsanCS64&amp;theme=github&amp;title_color=047857&amp;text_color=24292F&amp;bg_color=FFFFFF&amp;border_color=D1FAE5&amp;icon_color=059669&amp;chart_color=10B981" width="350" alt="Repositories grouped by primary language" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AhsanCS64&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=10B981&amp;fire=34D399&amp;currStreakLabel=10B981&amp;sideLabels=E5E7EB&amp;dates=9CA3AF" />
-    <img src="https://streak-stats.demolab.com?user=AhsanCS64&amp;hide_border=true&amp;background=FFFFFF&amp;ring=059669&amp;fire=10B981&amp;currStreakLabel=047857" width="495" alt="GitHub contribution streak" />
-  </picture>
-</p>
-
-<p align="center"><sub>The language chart groups repositories by primary language. Cards are generated by external services.</sub></p>
-
-<p align="center"><a href="https://github.com/AhsanCS64">Contributions</a> · <a href="https://github.com/AhsanCS64?tab=repositories">Repositories</a> · <a href="https://github.com/AhsanCS64?tab=stars">Stars</a></p>
-
-<a name="connect"></a>
-<h2><img src="https://img.shields.io/badge/07-LET%27S_CONNECT-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="07 · Let's connect" /></h2>
-
-I'm open to **research collaborations, internships and software projects**. Let's talk about deep learning, Bangla NLP, medical vision-language learning, software engineering or competitive programming.
-
-<p align="center">
-  <a href="mailto:kushalahsan@gmail.com"><img src="https://img.shields.io/badge/LET%27S_BUILD_SOMETHING_USEFUL-10B981?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me to collaborate" /></a>
-</p>
-
-<p align="center">
+  <strong>Get in touch</strong><br>
   <a href="mailto:kushalahsan@gmail.com">kushalahsan@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/h-m-ahsan-habib-kushal-0263731a1/">LinkedIn</a> ·
-  <a href="https://ahsanhabibkushal.vercel.app/">Portfolio</a> ·
-  <a href="https://huggingface.co/Archmage64">Hugging Face</a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:064E3B,50:10B981,100:064E3B&amp;height=3" width="100%" alt="" />
-
-<p align="center">
-  <b>Curiosity → Knowledge → Understanding → Mastery</b><br />
-  <sub>Made with curiosity, code and a little magic.</sub>
+  <a href="https://www.linkedin.com/in/ahsanhabibkushal/">LinkedIn</a> ·
+  <a href="https://www.researchgate.net/profile/H-M-Kushal">ResearchGate</a>
 </p>
