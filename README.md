@@ -154,7 +154,7 @@ These validation scores use a different setup and metric from the official-test 
 <td width="50%" valign="top">
   <h3>🌾 Detective Rice!</h3>
   <p><b>Computer vision for rice varieties</b></p>
-  <p>Classify Bangladeshi rice varieties from close-up images of individual uncooked grains, with top-three predictions and two inference runtimes.</p>
+  <p>Rank three likely Bangladeshi rice varieties from a photo of one uncooked grain using PyTorch or ONNX Runtime.</p>
   <p><sub>PyTorch · ONNX Runtime · Streamlit</sub></p>
   <a href="https://detective-rice.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-10B981?style=flat-square" alt="Try Detective Rice" /></a>
   <a href="https://github.com/AhsanCS64/Detective-Rice"><img src="https://img.shields.io/badge/SOURCE-064E3B?style=flat-square&amp;logo=github&amp;logoColor=34D399" alt="Detective Rice source" /></a>
@@ -193,11 +193,11 @@ These validation scores use a different setup and metric from the official-test 
 
 | Project | Focus |
 | :--- | :--- |
-| **Game<wbr>Sense V2**<br>[Demo](https://gamesense-v2.streamlit.app/) · [Code](https://github.com/AhsanCS64/GameSenseV2) | Find games based on one favourite title or several games you like. |
+| **GameSense V2**<br>[Demo](https://gamesense-v2.streamlit.app/) · [Code](https://github.com/AhsanCS64/GameSenseV2) | Find games based on one favourite title or several games you like. |
 | **Scarlet Dish**<br>[Demo](https://scarlet-dish.streamlit.app/) · [Code](https://github.com/AhsanCS64/Scarlet-Dish) | Nearly 10,000 South Asian recipes, ingredient- and season-aware discovery, semantic similarity and rule-based adaptation to seven cuisines. |
-| **Khamar<wbr>Bari**<br>[Demo](https://khamar-bari-v2-rho.vercel.app/) · [Code](https://github.com/AhsanCS64/KhamarBari_v2) | Livestock, poultry, fisheries, workforce, expenses, orders and production. React, Node.js, Express and MongoDB. |
+| **KhamarBari**<br>[Demo](https://khamar-bari-v2-rho.vercel.app/) · [Code](https://github.com/AhsanCS64/KhamarBari_v2) | Livestock, poultry, fisheries, workforce, expenses, orders and production. React, Node.js, Express and MongoDB. |
 | **CMRx**<br>[Demo](https://cmrx.rf.gd/cmrx/Homepage.php) · [Code](https://github.com/AhsanCS64/cmrx) | Medical-record management and disease tracking. PHP and MySQL. |
-| **Image<wbr>Hater**<br>[Code](https://github.com/AhsanCS64/ImageHater) | Document scanning, corner detection, perspective correction, cleanup and multi-page PDF export. Python, OpenCV and PyInstaller. |
+| **ImageHater**<br>[Code](https://github.com/AhsanCS64/ImageHater) | Document scanning, corner detection, perspective correction, cleanup and multi-page PDF export. Python, OpenCV and PyInstaller. |
 | **Time Zone Meeting Planner**<br>[Code](https://github.com/AhsanCS64/Time-Zone-Meeting-Planner) | An interactive desktop utility for overlapping working hours using Python's `zoneinfo`. |
 | **FACTIV** | Garment-factory management with role-based operational modules. PHP and MySQL. |
 | **LYKORA** | A water-intelligence **concept** for garment-industry ETP monitoring, analytics and anomaly detection. |
@@ -327,9 +327,9 @@ National Institute of Textile Engineering and Research **(NITER), University of 
 | :--- | :--- |
 | [IBM AI Engineering Professional Certificate](https://www.credly.com/badges/34d55b30-25b8-4827-8512-227e45d27223) | IBM |
 | [IBM Data Science Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/WONVSK7AXK14) | IBM |
-| [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/0XXI95BCSCB6) | Deep<wbr>Learning.AI |
-| [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/BMUJJZF86X8W) | Deep<wbr>Learning.AI · Stanford Online |
-| [PyTorch for Deep Learning](https://www.coursera.org/account/accomplishments/professional-cert/AKKNOEB1ZK53) | Deep<wbr>Learning.AI |
+| [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/0XXI95BCSCB6) | Deep&#8203;Learning.AI |
+| [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/BMUJJZF86X8W) | Deep&#8203;Learning.AI · Stanford Online |
+| [PyTorch for Deep Learning](https://www.coursera.org/account/accomplishments/professional-cert/AKKNOEB1ZK53) | Deep&#8203;Learning.AI |
 
 <a name="activity"></a>
 <h2><img src="https://img.shields.io/badge/06-GITHUB_ACTIVITY-064E3B?style=for-the-badge&amp;labelColor=10B981" alt="06 · GitHub activity" /></h2>
